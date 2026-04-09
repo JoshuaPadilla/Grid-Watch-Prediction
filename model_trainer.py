@@ -33,3 +33,5 @@ with open("outage_model.pkl", "wb") as file:
     pickle.dump(model, file)
 
 print("\nModel trained and saved as 'outage_model.pkl' successfully.")
+
+# pm2 start "$PWD/.venv/bin/gunicorn" --name gridwatch-prediction --interpreter none --cwd "$PWD" -- -w 2 -b 0.0.0.0:3012 flask_outage_api:app

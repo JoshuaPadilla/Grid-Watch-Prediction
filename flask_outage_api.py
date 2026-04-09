@@ -81,4 +81,4 @@ def predict():
 
 # --- RUN SERVER ---
 if __name__ == "__main__":
-    app.run(port=3001, debug=True)
+    app.run(port=3012, debug=True)
